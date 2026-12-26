@@ -1,0 +1,28 @@
+{
+  "name": "blog_backend",
+  "version": "1.0.0",
+  "description": "A blog application which has primary task of retrieving and creating blogs,we can like an ddislike here and comment",
+  "keywords": [
+    "BLOG",
+    "CREATE",
+    "FETCH"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "ANY_BLOG"
+  },
+  "license": "ISC",
+  "author": "ASTHA PATHANIA",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"nodemon server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6",
+    "nodemon": "^3.1.14"
+  }
+}
